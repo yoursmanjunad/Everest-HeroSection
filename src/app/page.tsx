@@ -1,8 +1,7 @@
 "use client";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
-import gsap from "gsap";
-import { useEffect } from "react";
+
 export default function Home() {
   
   return (
@@ -17,9 +16,9 @@ export default function Home() {
       />
 
       {/* Content */}
-      <div className="relative z-10 flex flex-col justify-center h-full text-white px-6 md:px-24 max-w-6xl">
+      <div  className="relative z-10 flex flex-col justify-center h-full text-white px-6 md:px-24 max-w-6xl">
         {/* YC Tag */}
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/20 bg-white/5 backdrop-blur-md text-white text-sm md:text-base font-medium mb-8 w-fit">
+        <div  className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/20 bg-white/5 backdrop-blur-md text-white text-sm md:text-base font-medium mb-8 w-fit">
           {/* <span className="inline-block w-2 h-2 rounded-full bg-blue-400 [font-family:var(--font-lora)]"></span> */}
           <Image src="/yc.png" alt="YC Logo" width={20} height={20} className=""/>
           Backed by Y Combinator
@@ -31,7 +30,7 @@ export default function Home() {
         </h1>
 
         {/* Subtext */}
-        <p className="mt-6 text-base md:text-lg lg:text-xl text-gray-200 max-w-3xl [font-family:var(--font-lora)] ">
+        <p  className="mt-6 text-base md:text-lg lg:text-xl text-gray-200 max-w-3xl [font-family:var(--font-lora)] ">
           Our AI support engineers handle tickets at Netflix-level speed, helping you grow without limits.
         </p>
 
