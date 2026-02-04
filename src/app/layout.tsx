@@ -14,8 +14,8 @@ const lora = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Everest - AI Native Support",
-  description: "Everest - AI Native Support",
+  title: "Sri Venkateshwara Electronics & Services - Expert TV Repair",
+  description: "Trusted local TV repair service specializing in LED and LCD repairs. 45+ years experience. Call 9030926564 for all major brands.",
 };
 
 export default function RootLayout({
